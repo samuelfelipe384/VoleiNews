@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vôlei News</title>
+  <!-- Importando Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilo personalizado -->
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    footer {
+      background: #212529;
+      color: white;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar (Menu do topo) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <!-- Nome do site -->
+      <a class="navbar-brand" href="#">Vôlei News</a>
+      <!-- Botão de menu mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Links do menu -->
+      <div class="collapse navbar-collapse" id="menuNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="http://127.0.0.1:5500/index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://webvolei.com.br/">Brasil</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://ge.globo.com/volei/">Mundo</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://br.volleyballworld.com/global-schedule#fromDate=2025-09-01&yearseason=2025">Competições</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/portal_volei/">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Seção de Cards de notícias -->
+  <div class="container my-5 vh-100">
+    <h2 class="mb-4 text-center">Últimas Notícias</h2>
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imagem1.png" class="card-img-top" alt="Notícia 1">
+          <div class="card-body">
+            <h5 class="card-title">Brasil vence clássico contra Argentina</h5>
+            <p class="card-text">Em partida intensa, a seleção brasileira derrotou a Argentina e segue invicta.</p>
+            <a href="https://www.olympics.com/pt/noticias/vnl-masculina-2025-semana-tres-brasil-argentina" class="btn btn-primary">Ler mais</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imagem2.jpg" class="card-img-top" alt="Notícia 2">
+          <div class="card-body">
+            <h5 class="card-title">Itália conquista torneio europeu</h5>
+            <p class="card-text">Equipe italiana surpreende e garante título na final contra a Polônia.</p>
+            <a href="https://www.olympics.com/pt/noticias/liga-das-nacoes-volei-vnl-2025-feminina-italia-favorita-mundial" class="btn btn-primary">Ler mais</a>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card">
+          <img src="imagem3.jpg" class="card-img-top" alt="Notícia 3">
+          <div class="card-body">
+            <h5 class="card-title">Jogadora brasileira bate recorde</h5>
+            <p class="card-text">A atleta alcançou a marca de maior pontuadora da temporada.</p>
+            <a href="https://noataque.com.br/volei/vnl/noticia/2025/07/13/volei-julia-kudiess-quebra-recorde-na-vnl-mira-marca-de-carolana/" class="btn btn-primary">Ler mais</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container text-center">
+      <p>&copy; 2025 Vôlei News - Todos os direitos reservados</p>
+      <p>Desenvolvido com ❤️ usando Bootstrap</p>
+    </div>
+  </footer>
+
+  <!-- Importando Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
